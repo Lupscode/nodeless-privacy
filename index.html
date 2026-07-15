@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Nodeless</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1c1c1e;
+    --muted: #6b6b70;
+    --accent: #8e2430;
+    --card: #f5f5f7;
+    --border: #e2e2e6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d0d0f;
+      --fg: #e8e8ea;
+      --muted: #9a9aa0;
+      --accent: #e05563;
+      --card: #17171a;
+      --border: #2a2a2e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 1.8rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 40px 0 12px; padding-top: 8px; border-top: 1px solid var(--border); }
+  a { color: var(--accent); }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  .meta { color: var(--muted); font-size: .92rem; margin-bottom: 28px; }
+  .note {
+    background: var(--card);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+    padding: 12px 16px;
+    font-size: .95rem;
+    color: var(--muted);
+  }
+  footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Política de Privacidade — Nodeless</h1>
+  <p class="meta">
+    <strong>Última atualização:</strong> 2026-07-13<br>
+    <strong>Aplicativo:</strong> Nodeless (<code>lupscode.nodeless</code>)<br>
+    <strong>Controlador:</strong> Lupscode
+  </p>
+
+  <p class="note">
+    O texto completo e localizado também está disponível <strong>no app</strong> em
+    <strong>Configurações → Política de Privacidade</strong>.
+  </p>
+
+  <p>Esta Política de Privacidade descreve como o aplicativo Nodeless trata dados pessoais, em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong> e com exigências de transparência de plataformas e de parceiros de publicidade (incluindo <strong>Google AdMob</strong>, quando anúncios forem exibidos).</p>
+
+  <h2>1. Controlador dos dados</h2>
+  <p>O controlador responsável pelo tratamento dos dados pessoais no contexto deste aplicativo é <strong>Lupscode</strong>, desenvolvedor do app <strong>Nodeless</strong> (identificador Android: <code>lupscode.nodeless</code>).</p>
+  <p>Para exercer direitos ou tirar dúvidas sobre privacidade, use o <strong>canal de contato da ficha do Nodeless na Google Play</strong> (e-mail do desenvolvedor). Quando um e-mail direto estiver definido no app, ele prevalece como canal indicado na política in-app.</p>
+
+  <h2>2. Quais dados são tratados</h2>
+  <p>O Nodeless é, em essência, um <strong>cliente para servidores ComfyUI</strong> que você mesmo configura. A maior parte das informações fica apenas no seu dispositivo ou no servidor que você indicar.</p>
+  <p><strong>Dados que podem ser armazenados localmente no dispositivo:</strong></p>
+  <ul>
+    <li>data de nascimento informada no primeiro uso (verificar faixa etária e política de conteúdo);</li>
+    <li>endereço/IP e porta do servidor ComfyUI configurado por você;</li>
+    <li>preferência de idioma da interface;</li>
+    <li>workflows importados, preferências de interface e metadados de gerações salvas;</li>
+    <li>imagens/vídeos salvos na galeria do app ou exportados para a galeria do sistema;</li>
+    <li>pacotes de tradução on-device (Google ML Kit), quando baixados;</li>
+    <li>estado de geração em segundo plano e preferências relacionadas.</li>
+  </ul>
+  <p><strong>Dados de uso técnico que podem ser processados por terceiros</strong> quando há anúncios (Google AdMob) ou serviços do Google no dispositivo:</p>
+  <ul>
+    <li>identificadores de publicidade do dispositivo;</li>
+    <li>informações do aparelho e do app (modelo, SO, versão do app, idioma);</li>
+    <li>endereço IP e dados de rede aproximados;</li>
+    <li>interações com anúncios (impressões, cliques) e sinais de medição; e, com consentimento quando exigido, personalização.</li>
+  </ul>
+  <p>Não solicitamos cadastro com nome, e-mail de conta própria do app, CPF ou senha. Não operamos login centralizado nosso.</p>
+  <p>Prompts, imagens e arquivos enviados ao ComfyUI trafegam para o <strong>servidor que você configurou</strong>. Nós não hospedamos esse servidor nem temos acesso a ele por padrão.</p>
+
+  <h2>3. Como coletamos</h2>
+  <ul>
+    <li>Diretamente de você: data de nascimento, IP/porta, prompts, imagens e configurações.</li>
+    <li>Automaticamente no dispositivo: preferências, caches e banco local de gerações.</li>
+    <li>Por SDKs de terceiros (quando ativos): Google AdMob e componentes Google (ex.: modelos ML Kit; Google Play).</li>
+    <li>Permissões do sistema, quando você autoriza: internet, estado da rede, notificações, galeria/arquivos.</li>
+  </ul>
+
+  <h2>4. Finalidades e bases legais (LGPD)</h2>
+  <p>Tratamos dados apenas para finalidades legítimas, com bases no <strong>art. 7º da LGPD</strong>, conforme o caso:</p>
+  <ul>
+    <li><strong>Prestação do serviço</strong> (conectar ao ComfyUI, gerar e salvar resultados, traduzir prompts, notificar conclusão): execução de contrato / procedimentos preliminares a pedido do titular (art. 7º, V) e legítimo interesse quando aplicável (art. 7º, IX).</li>
+    <li><strong>Verificação de idade e política de conteúdo</strong>: cumprimento de obrigação quando cabível e legítimo interesse na proteção de menores e uso seguro.</li>
+    <li><strong>Preferências e configurações</strong>: legítimo interesse / execução do serviço.</li>
+    <li><strong>Publicidade (AdMob)</strong>, medição e anúncios personalizados (se aplicável): <strong>consentimento</strong> (art. 7º, I) quando exigido (ex.: UMP do Google), ou outra base legítima admitida para anúncios não personalizados.</li>
+    <li><strong>Segurança e prevenção a abuso</strong>: legítimo interesse (art. 7º, IX).</li>
+  </ul>
+  <p>O uso essencial como cliente do seu ComfyUI <strong>não é condicionado</strong> a consentimento desnecessário para essa funcionalidade principal.</p>
+
+  <h2>5. Compartilhamento e terceiros</h2>
+  <p><strong>Não vendemos</strong> seus dados pessoais.</p>
+  <p>Pode haver compartilhamento ou acesso por:</p>
+  <ul>
+    <li><strong>Servidor ComfyUI</strong> que você escolher;</li>
+    <li><strong>Google</strong> (AdMob / serviços Google) — ver <a href="https://policies.google.com/privacy" rel="noopener">Política de Privacidade da Google</a>;</li>
+    <li><strong>Google Play</strong> / fabricante do dispositivo;</li>
+    <li><strong>Autoridades</strong>, quando houver obrigação legal ou ordem válida.</li>
+  </ul>
+
+  <h2>6. Transferência internacional</h2>
+  <p>Anúncios ou downloads de modelos Google podem implicar processamento <strong>fora do Brasil</strong>, com salvaguardas dos provedores e, quando aplicável, o Capítulo V da LGPD. O tráfego com o ComfyUI depende de onde o servidor está hospedado.</p>
+
+  <h2>7. Armazenamento e retenção</h2>
+  <p>Dados locais permanecem no aparelho até você apagá-los (desinstalar, limpar dados do app ou exclusões no app). Dados do AdMob/Google seguem os prazos desses serviços. <strong>Não mantemos banco central</strong> com o conteúdo das suas gerações.</p>
+
+  <h2>8. Segurança</h2>
+  <p>Medidas razoáveis compatíveis com a natureza do app. Nenhum sistema é 100% seguro. ComfyUI em rede local costuma usar <strong>HTTP sem TLS</strong>, com riscos de rede local.</p>
+
+  <h2>9. Direitos do titular (art. 18 da LGPD)</h2>
+  <p>Na medida aplicável, você pode solicitar: confirmação, acesso, correção, anonimização/bloqueio/eliminação, portabilidade (com limites legais), eliminação de dados baseados em consentimento, informação sobre compartilhamentos, revogação de consentimento, oposição e petição à <strong>ANPD</strong>.</p>
+  <p>Muitos direitos podem ser exercidos <strong>diretamente no aparelho</strong> (limpar dados / desinstalar). Para pedidos formais, use o contato da ficha na Play Store (ou o e-mail indicado no app).</p>
+
+  <h2>10. Crianças, adolescentes e conteúdo</h2>
+  <p>A data de nascimento é usada para regras de conteúdo (ex.: filtros em certos workflows com imagem para menores de 18) e fica <strong>local</strong>. Responsáveis devem supervisionar o uso por menores.</p>
+
+  <h2>11. Anúncios e identificadores</h2>
+  <p>Quando anúncios estiverem ativos, o <strong>Google AdMob</strong> (e parceiros) poderá usar SDKs e identificadores de publicidade para exibir e medir anúncios e, com consentimento adequado, personalizar. Opções: configurações do dispositivo e formulário de mensagens de privacidade (UMP) do Google, quando exibido.</p>
+
+  <h2>12. Alterações</h2>
+  <p>Podemos atualizar esta política. A data de atualização consta no topo. Em mudanças relevantes, buscaremos dar destaque razoável no app ou na loja.</p>
+
+  <h2>13. Contato e autoridade</h2>
+  <ul>
+    <li>Contato: ficha do <strong>Nodeless</strong> na Google Play (e-mail do desenvolvedor), ou e-mail configurado no app.</li>
+    <li><strong>ANPD:</strong> <a href="https://www.gov.br/anpd" rel="noopener">https://www.gov.br/anpd</a></li>
+  </ul>
+
+  <footer>
+    Este documento é informativo e de transparência; <strong>não substitui aconselhamento jurídico personalizado</strong>.
+  </footer>
+</main>
+</body>
+</html>
