@@ -24,7 +24,7 @@
 
   <h1>Política de Privacidad — Nodeless</h1>
   <p class="meta">
-    <strong>Última actualización:</strong> 2026-07-13<br>
+    <strong>Última actualización:</strong> 2026-07-16<br>
     <strong>Aplicación:</strong> Nodeless (<code>lupscode.nodeless</code>)<br>
     <strong>Responsable:</strong> Lupscode
   </p>
@@ -45,6 +45,7 @@
   <p><strong>Datos que pueden guardarse localmente:</strong></p>
   <ul>
     <li>fecha de nacimiento (verificación de edad y política de contenido);</li>
+    <li>preferencia de contenido adulto/NSFW (opt-in en ajustes, desactivada por defecto);</li>
     <li>IP/host y puerto de ComfyUI;</li>
     <li>idioma de la interfaz;</li>
     <li>workflows importados, preferencias y metadatos de generaciones;</li>
@@ -59,7 +60,7 @@
   <p>Directamente de usted; de forma automática en el dispositivo; mediante SDKs de terceros cuando están activos (AdMob, ML Kit, Google Play); y por permisos del sistema que usted conceda (red, notificaciones, galería/archivos).</p>
 
   <h2>4. Finalidades y bases legales (LGPD)</h2>
-  <p>Tratamos datos para prestar el servicio de la app, aplicar reglas de edad/contenido, guardar preferencias, seguridad y — cuando haya anuncios — publicidad y medición (con consentimiento cuando la ley o Google lo exijan, p. ej. UMP). Bases típicas: <strong>art. 7 LGPD</strong> (consentimiento, ejecución del servicio, interés legítimo, entre otras aplicables).</p>
+  <p>Tratamos datos para prestar el servicio de la app, aplicar reglas de edad/contenido (filtro de palabras en prompts bloqueado por defecto; mayores de 18 pueden habilitar contenido adulto en Ajustes; incluso entonces, workflows con imágenes de la galería del dispositivo o del servidor ComfyUI siguen filtrados; menores de 18 siempre filtrados), guardar preferencias, seguridad y — cuando haya anuncios — publicidad y medición (con consentimiento cuando la ley o Google lo exijan, p. ej. UMP). Bases típicas: <strong>art. 7 LGPD</strong> (consentimiento, ejecución del servicio, interés legítimo, entre otras aplicables).</p>
   <p>El uso esencial como cliente de su ComfyUI <strong>no se condiciona</strong> a un consentimiento innecesario para esa función principal.</p>
 
   <h2>5. Cesiones y terceros</h2>
@@ -78,7 +79,14 @@
   <p>Cuando corresponda: confirmación, acceso, corrección, anonimización/bloqueo/eliminación, portabilidad (con límites legales), eliminación de datos basados en consentimiento, información sobre cesiones, revocación del consentimiento, oposición y petición a la <strong>ANPD</strong>. Muchos derechos se ejercen borrando datos locales. Para solicitudes formales, use el contacto de esta política.</p>
 
   <h2>10. Menores y contenido</h2>
-  <p>Pedimos la fecha de nacimiento para reglas de contenido (p. ej. filtros en ciertos workflows con imagen si es menor de 18) y queda <strong>local</strong>. Los responsables deben supervisar el uso por menores.</p>
+  <p>La fecha de nacimiento y la preferencia de contenido adulto (NSFW) se usan para reglas de contenido y quedan <strong>locales</strong> en el dispositivo.</p>
+  <ul>
+    <li>El <strong>filtro de palabras</strong> en los prompts está <strong>bloqueado por defecto</strong> para todos.</li>
+    <li>Los <strong>mayores de 18</strong> pueden habilitar contenido adulto en <strong>Ajustes</strong> (opt-in).</li>
+    <li>Incluso con esa opción activa, los workflows que usan imágenes de la <strong>galería del dispositivo</strong> o del <strong>servidor ComfyUI</strong> <strong>siguen filtrados</strong>, para prevenir el uso de fotos de personas reales en contenido sin consentimiento.</li>
+    <li>Los <strong>menores de 18</strong> permanecen <strong>siempre</strong> filtrados.</li>
+  </ul>
+  <p>Los responsables deben supervisar el uso por menores.</p>
 
   <h2>11. Anuncios</h2>
   <p>Con anuncios activos, <strong>AdMob</strong> puede usar SDKs e identificadores para mostrar y medir anuncios y, con consentimiento, personalizarlos. Gestione opciones en el dispositivo y en el formulario UMP cuando aparezca.</p>

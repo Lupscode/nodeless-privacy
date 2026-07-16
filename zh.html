@@ -24,7 +24,7 @@
 
   <h1>隐私政策 — Nodeless</h1>
   <p class="meta">
-    <strong>最后更新:</strong> 2026-07-13<br>
+    <strong>最后更新:</strong> 2026-07-16<br>
     <strong>应用:</strong> Nodeless（<code>lupscode.nodeless</code>）<br>
     <strong>数据控制者:</strong> Lupscode
   </p>
@@ -42,7 +42,7 @@
 
   <h2>2. 处理哪些数据</h2>
   <p>Nodeless 主要是连接您自行配置的 <strong>ComfyUI 服务器的客户端</strong>。大部分信息仅保存在您的设备或您指定的服务器上。</p>
-  <p><strong>可能本地存储：</strong>出生日期（年龄与内容策略）、ComfyUI 主机/IP 与端口、界面语言、导入的工作流与生成元数据、您保存/导出的媒体、ML Kit 翻译包、后台生成状态等。</p>
+  <p><strong>可能本地存储：</strong>出生日期（年龄与内容策略）、成人/NSFW 内容偏好（设置中选择启用，默认关闭）、ComfyUI 主机/IP 与端口、界面语言、导入的工作流与生成元数据、您保存/导出的媒体、ML Kit 翻译包、后台生成状态等。</p>
   <p><strong>展示广告（Google AdMob）或使用 Google 服务时的技术数据：</strong>广告标识符、设备/应用信息、IP 与大致网络信息、广告展示/点击等；在需要并获得同意时可含个性化相关信号。</p>
   <p>我们不要求应用内账号（姓名、登录邮箱、证件号或密码）。提示词与图片发送至<strong>您配置的 ComfyUI</strong>；我们不托管该服务器，默认无法访问。</p>
 
@@ -50,7 +50,7 @@
   <p>您直接提供；设备本地自动保存；在启用时通过第三方 SDK（AdMob、ML Kit、Google Play 等）；以及您授予的系统权限（网络、通知、相册/文件等）。</p>
 
   <h2>4. 目的与法律依据（LGPD）</h2>
-  <p>用于提供应用服务、年龄/内容策略、偏好设置、安全，以及（若有广告）广告展示与衡量（在法律或 Google 要求时通过同意，例如 UMP）。依据 <strong>LGPD 第 7 条</strong>等适用基础（同意、履行服务、合法利益等）。核心 ComfyUI 客户端功能不以不必要的同意为条件。</p>
+  <p>用于提供应用服务、年龄/内容策略（提示词语过滤默认开启；年满 18 岁可在设置中启用成人内容；即使启用，使用设备图库或 ComfyUI 服务器图片的工作流仍会过滤；未满 18 岁始终过滤）、偏好设置、安全，以及（若有广告）广告展示与衡量（在法律或 Google 要求时通过同意，例如 UMP）。依据 <strong>LGPD 第 7 条</strong>等适用基础（同意、履行服务、合法利益等）。核心 ComfyUI 客户端功能不以不必要的同意为条件。</p>
 
   <h2>5. 共享与第三方</h2>
   <p>我们不出售个人数据。可能涉及：您配置的 ComfyUI、Google（AdMob 等）、Google Play，以及依法要求的主管机关。另请参阅 <a href="https://policies.google.com/privacy" rel="noopener">Google 隐私政策</a>。</p>
@@ -68,7 +68,14 @@
   <p>在适用范围内可请求：确认处理、访问、更正、匿名化/限制/删除、可携、撤回同意、异议及向 <strong>ANPD</strong> 投诉等。许多权利可通过删除本地数据行使。正式请求请使用本政策中的联系方式。</p>
 
   <h2>10. 未成年人与内容</h2>
-  <p>为内容规则（如未满 18 岁在部分含图工作流中的词过滤）在<strong>本地保存</strong>出生日期。监护人应监督未成年人使用。</p>
+  <p>为年龄与内容策略在<strong>本地保存</strong>出生日期，并可本地保存成人内容（NSFW）偏好。</p>
+  <ul>
+    <li>提示词<strong>语过滤默认开启</strong>（拦截）。</li>
+    <li><strong>年满 18 岁</strong>可在<strong>设置</strong>中选择启用成人内容。</li>
+    <li>即使启用，使用<strong>设备图库</strong>或 <strong>ComfyUI 服务器</strong>图片的工作流<strong>仍会过滤</strong>（以防止将真实人物照片用于未经同意的内容）。</li>
+    <li><strong>未满 18 岁</strong>始终适用过滤。</li>
+  </ul>
+  <p>监护人应监督未成年人使用。</p>
 
   <h2>11. 广告</h2>
   <p>启用广告时，<strong>AdMob</strong> 可使用 SDK 与广告 ID 进行展示与衡量，并在适当同意下个性化。可在设备设置及 UMP 表单中管理。</p>
